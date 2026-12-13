@@ -27,6 +27,10 @@ It writes a static page with a `report.json`, built to run on a schedule and pub
 
 [![The release-scope page with one Jira issue chosen and the tags it needs picked in two services](https://modern-python.github.io/release-scope/screenshot.png)](https://modern-python.github.io/release-scope/)
 
+<p align="center">
+  <img src="docs/assets/release-scope-sticker.png" alt="release-scope sticker" width="240">
+</p>
+
 ## Quickstart
 
 ```sh
