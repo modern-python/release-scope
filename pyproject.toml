@@ -55,7 +55,7 @@ dev = [
     "respx>=0.23.1",
     "httpx>=0.28.1",
     "httpcore2>=2",
-    "pytest-playwright>=0.10",
+    "pytest-playwright[base-url]>=0.10",
 ]
 lint = [
     "ruff",
